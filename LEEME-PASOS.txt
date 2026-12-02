@@ -1,0 +1,36 @@
+BTS LAUNCHER - PASOS
+====================
+
+1) PERSONALIZAR (opcional, se puede hacer despues en GitHub)
+   Archivo: app/src/main/java/com/army/tvlauncher/MainActivity.java
+   Cambia HER_NAME (su nombre) y SPECIAL_TEXT (frase o fecha especial).
+
+2) IMAGENES (YA INCLUYE las fotos que enviaste; opcional cambiarlas; sin ellas se ve con degradados morados)
+   (Ya incluye fondos morados originales bg_*.jpg. Si pones fotos tuyas, usa EL MISMO NOMBRE y formato .jpg para reemplazarlos; si usas otra extension borra antes el .jpg con ese nombre, o el build fallara.)
+   Ponlas en: app/src/main/res/drawable-nodpi/
+   Nombres EXACTOS (minusculas, sin espacios, .webp .jpg o .png):
+     bg_default      fondo general
+     bg_rm  bg_jin  bg_suga  bg_jhope  bg_jimin  bg_v  bg_jungkook   fondo de cada integrante
+     member_rm  member_jin  member_suga  member_jhope  member_jimin  member_v  member_jungkook   foto cuadrada del integrante
+   Tamano: fondos 1920x1080 maximo; fotos de integrantes 300x300. Cada una por debajo de 300 KB.
+   No repitas el mismo nombre con dos extensiones.
+
+3) SUBIR A GITHUB (con internet)
+   - Crea cuenta y un repositorio nuevo (por ejemplo bts-tv-launcher).
+   - "uploading an existing file": arrastra TODO el contenido de esta carpeta (incluida .github).
+   - Pulsa Commit changes.
+   - Si en la pestana Actions no aparece "Build APK": Add file > Create new file, escribe el nombre
+     .github/workflows/build.yml y pega el contenido de build-workflow-copia.yml.
+
+4) DESCARGAR EL APK
+   - Pestana Actions > el ultimo "Build APK" con check verde > abajo, Artifacts > BTS-Launcher-APK.
+   - Descomprime el zip: dentro esta app-debug.apk. Copialo a la USB.
+
+5) INSTALAR EN EL TV (sin internet)
+   - Conecta la USB y abre un explorador de archivos en el TV; toca app-debug.apk e instala
+     (permite "fuentes desconocidas" si lo pide).
+   - Abre "BTS Launcher" desde las apps para probarlo. Al pulsar Home, el TV puede preguntar que
+     pantalla de inicio usar: elige BTS Launcher.
+
+6) PARA QUITARLO
+   Ajustes > Apps > BTS Launcher > Desinstalar. El TV vuelve a su interfaz original.
